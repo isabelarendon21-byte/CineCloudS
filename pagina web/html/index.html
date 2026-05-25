@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineCloud</title>
+    <link rel="stylesheet" href="css/style.css">
+    <h1 style="font-size: 50px; color: cornflowerblue;"><center><i>CineCloudS</i></center></h1>
+    <script src="https://kit.fontawesome.com/a55a517c31.js" crossorigin="anonymous"></script>
+</head>
+<br>
+<body style="background-color: black;">
+
+    <div id="conteItemsCarrusel">
+    <div class="itemCarrusel" id="itemCarrusel-1">
+        <div class="tarjetaCarrusel" id="tarjetaCarrusel-1">
+            <img src="img/11111111111111111111111111.PNG" alt="Kiki">
+        </div>
+        <div class="flechasCarrusel">
+            <a href="#itemCarrusel-6"><i class="fa-solid fa-circle-left"></i>
+                </a>
+            <a href="#itemCarrusel-2"><i class="fa-solid fa-circle-right"></i>
+            </a>
+
+        </div>
+    </div>
+    <div class="itemCarrusel" id="itemCarrusel-2">
+        <div class="tarjetaCarrusel" id="tarjetaCarrusel-2">
+            <img src="img/8cd8aecf-874a-44e2-9259-df41b7edb878_alta-libre-aspect-ratio_default_0.jpg" alt="Myers">
+        </div>
+        <div class="flechasCarrusel">
+            <a href="#itemCarrusel-1"><i class="fa-solid fa-circle-left"></i>
+            </a>
+            <a href="#itemCarrusel-3"><i class="fa-solid fa-circle-right"></i>
+            </a>
+        </div>
+    </div>
+    
+  <div class="itemCarrusel" id="itemCarrusel-3"> 
+        <div class="tarjetaCarrusel" id="tarjetaCarrusel-3">
+            <img src="img/GU6BIdMWwAAPiwE.jpg" alt="POnyo">
+        </div>
+        <div class="flechasCarrusel">
+            <a href="#itemCarrusel-2"><i class="fa-solid fa-circle-left"></i>
+            </a>
+           <a href="#itemCarrusel-4"><i class="fa-solid fa-circle-right"></i>
+           </a>
+        </div>
+    </div>
+
+        <div class="itemCarrusel" id="itemCarrusel-4"> 
+        <div class="tarjetaCarrusel" id="tarjetaCarrusel-3">
+            <img src="img/lllltdlucidrg.jpg" alt="Ltdll">
+        </div>
+        <div class="flechasCarrusel">
+            <a href="#itemCarrusel-3"><i class="fa-solid fa-circle-left"></i>
+                </a>
+            <a href="#itemCarrusel-5"><i class="fa-solid fa-circle-right"></i>
+                </a>
+        </div>
+    </div>
+
+    <div class="itemCarrusel" id="itemCarrusel-5"> 
+        <div class="tarjetaCarrusel" id="tarjetaCarrusel-3">
+            <img src="img/asdasdasdas.jpg" alt="star">
+        </div>
+        <div class="flechasCarrusel">
+            <a href="#itemCarrusel-4"><i class="fa-solid fa-circle-left"></i>
+                </a>
+            <a href="#itemCarrusel-6"><i class="fa-solid fa-circle-right"></i>
+                </a>
+        </div>
+    </div>
+
+ <div class="itemCarrusel" id="itemCarrusel-6"> 
+        <div class="tarjetaCarrusel" id="tarjetaCarrusel-3">
+            <img src="img/viernestrece.jpg" alt="jason">
+        </div>
+        <div class="flechasCarrusel">
+            <a href="#itemCarrusel-5"><i class="fa-solid fa-circle-left"></i>
+                </a>
+            <a href="#itemCarrusel-1"><i class="fa-solid fa-circle-right"></i>
+                </a>
+    </div>
+    </div>
+
+    </div>
+
+</div>
+
+<script>
+
+let currentIndex = 1;
+
+const totalCarruseles = 6;
+
+setInterval(() => {
+
+    currentIndex++;
+
+    if(currentIndex > totalCarruseles){
+        currentIndex = 1;
+    }
+
+    location.href = "#itemCarrusel-" + currentIndex;
+
+}, 3000);
+
+</script>
+
+    <br>
+<div class="categorias">
+<center>
+    <div class="categoria"><a href="accion.html" ><img src="img/accion.jpg" alt="accion" width="250" height="250" ></a>
+    <p>Acción</p>
+    </div>
+    <div class="categoria"><a href="aventura.html"><img src="img/aventura.jpg" alt="aventura" width="250" height="250"></a>
+        <p>Aventura</p>
+        </div>
+        <div class="categoria">
+      <a href="comedia.html"><img src="img/comedia.jpg" alt="comedia" width="250" height="250"></a>
+      <p>Comedia</p>
+      </div>
+      <div class="categoria">
+      <a href="documental.html"><img src="img/documental.jpg" alt="documental" width="250" height="250"></a>
+      <p>Documental</p>
+      </div>
+</center>
+<br>
+<center>
+    <div class="categoria">
+    <a href="fantasia.html"><img src="img/fantasia.jpg" alt="fantasia" width="250" height="250"></a>
+    <p>Fantasia</p>
+    </div>
+     <div class="categoria"><a href="romance.html"><img src="img/romance.webp" alt="romance" width="250" height="250"></a>
+     <p>Romance</p>
+     </div>
+      <div class="categoria"><a href="scifi.html"><img src="img/scifi.jpg" alt="scifi" width="250" height="250"></a>
+      <p>Ciencia Ficción</p>
+      </div>
+      <div class="categoria"><a href="terror.html"><img src="img/teror.jpg" alt="terror" width="250" height="250"></a>
+      <p>Terror</p>
+      </div>
+</center>
+
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
